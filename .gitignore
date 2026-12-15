@@ -1,7 +1,4 @@
-# docs: https://git-scm.com/docs/gitignore
-
 **/node_modules
 **/dist
-**/package-lock.json
-**/yarn.lock
+**/private
 **/.env
