@@ -1,36 +1,38 @@
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
----
-
 ## Commands
 
 Prepare
 
-- `npm run clean`: Delete installed files
+- `pnpm clean`: Delete installed files
 - `pnpm install`: Install dependencies
+- `pnpm up --latest -r --interactive`: Update dependencies
 - `pnpm approve-builds`: Approve post-install scripts
-- `pnpm up --latest --interactive`: Update dependencies
 
-Format
+Format & Check
 
-- `pnpm run format`: Run prettier
-- `pnpm run lint`: Run eslint
-- `pnpm run typecheck`: Run type checker
+- `pnpm lint`: Run linter
+- `pnpm typecheck`: Run type checker
+- `pnpm build`: Build app
 
-Development
+Start
 
-- `pnpm run dev`: Run client in development
-- `pnpm run build`: Build app
-
-## Dependencies
-
-- "prettier"
+- `pnpm dev`: Run in dev mode
+- `pnpm preview`: Run in preview mode
 
 ---
 
-## Vite
+## Dependencies
+
+- "react" | "react-dom" | "@types/react" | "@types/react-dom"
+- "babel-plugin-react-compiler" | "@babel/core" | "@rolldown/plugin-babel" | "@types/babel\_\_core"
+- "oxlint"
+- "typescript" | "@types/node"
+- "vite" | "@vitejs/plugin-react"
+
+---
+
+# React + TypeScript + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
 
@@ -39,11 +41,14 @@ Currently, two official plugins are available:
 
 ## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+
+Note: This will impact Vite dev & build performances.
+You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
 ## Expanding the Oxlint configuration
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
 
 ```json
 {
