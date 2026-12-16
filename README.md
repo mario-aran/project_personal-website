@@ -10,8 +10,6 @@ Prepare
 Format & Check
 
 - `pnpm fmt`: Run formatter
-- `pnpm fmt:check`: Check format
-- `pnpm lint`: Run linter
 - `pnpm lint:fix`: Fix lint issues
 - `pnpm typecheck`: Run type checker
 - `pnpm build`: Build app
