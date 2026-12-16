@@ -27,7 +27,7 @@ Start
 
 - "react" | "react-dom" | "@types/react" | "@types/react-dom"
 - "babel-plugin-react-compiler" | "@babel/core" | "@rolldown/plugin-babel" | "@types/babel\_\_core"
-- "oxlint"
+- "oxlint" | "tsrs"
 - "typescript" | "@types/node"
 - "vite" | "@vitejs/plugin-react"
 
