@@ -24,7 +24,13 @@ Start
 ## Dependencies
 
 - "react" | "react-dom" | "@types/react" | "@types/react-dom"
+- "shadcn" | "cn" "class-variance-authority" | "tw-animate-css"
+  - "@base-ui/react"
+  - "@fontsource-variable/geist"
+  - "lucide-react"
+- "tailwindcss" | "@tailwindcss/vite"
 - "babel-plugin-react-compiler" | "@babel/core" | "@rolldown/plugin-babel" | "@types/babel\_\_core"
+- "oxfmt"
 - "oxlint" | "tsrs"
 - "typescript" | "@types/node"
 - "vite" | "@vitejs/plugin-react"
