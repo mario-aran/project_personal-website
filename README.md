@@ -10,7 +10,7 @@ Prepare
 Format & Check
 
 - `pnpm fmt`: Run formatter
-- `pnpm lint:fix`: Fix lint issues
+- `pnpm lint:fix`: Run linter
 - `pnpm typecheck`: Run type checker
 - `pnpm build`: Build app
 
@@ -24,7 +24,7 @@ Start
 ## Dependencies
 
 - "react" | "react-dom" | "@types/react" | "@types/react-dom"
-- "shadcn" | "cn" "class-variance-authority" | "tw-animate-css"
+- "shadcn" | "cn" | "class-variance-authority" | "tw-animate-css"
   - "@base-ui/react"
   - "@fontsource-variable/geist"
   - "lucide-react"
