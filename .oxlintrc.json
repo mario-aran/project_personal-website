@@ -17,5 +17,11 @@
         ]
       }
     ]
-  }
+  },
+  "overrides": [
+    {
+      "files": ["**/components/shadcn/**"],
+      "rules": { "react/only-export-components": "off" }
+    }
+  ]
 }
