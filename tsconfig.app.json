@@ -22,6 +22,9 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
 
+    // Custom
+    "resolveJsonModule": true,
+
     // Path aliases
     "paths": { "@/*": ["./src/*"] }
   },
