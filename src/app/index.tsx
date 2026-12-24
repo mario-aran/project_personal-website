@@ -1,5 +1,8 @@
+import { AppProvider } from './provider';
+import { AppRouter } from './router';
+
 export const App = () => (
-  <main>
-    <h1>Hello World</h1>
-  </main>
+  <AppProvider>
+    <AppRouter />
+  </AppProvider>
 );
