@@ -1,1 +1,114 @@
-{}
+{
+  "meta": {
+    "title": "",
+    "description": ""
+  },
+  "actions": {
+    "downloadCv": ""
+  },
+  "nav": {
+    "profile": "",
+    "skills": "",
+    "experience": "",
+    "education": "",
+    "certifications": "",
+    "languages": "",
+    "contact": "",
+    "toggleTheme": "",
+    "changeLanguage": "",
+    "openMenu": "",
+    "closeMenu": "",
+    "skipToContent": ""
+  },
+  "hero": {
+    "role": "",
+    "location": "",
+    "nationality": "",
+    "summary": ""
+  },
+  "sections": {
+    "profile": "",
+    "skills": "",
+    "experience": "",
+    "education": "",
+    "certifications": "",
+    "languages": "",
+    "contact": ""
+  },
+  "skills": {
+    "items": {
+      "typescript": "",
+      "javascript": "",
+      "python": "",
+      "react": "",
+      "reactNative": "",
+      "nodejs": "",
+      "sql": "",
+      "nosql": "",
+      "etl": "",
+      "excel": "",
+      "sap": "",
+      "aws": "",
+      "docker": "",
+      "kubernetes": "",
+      "cicd": "",
+      "git": "",
+      "linux": "",
+      "testAutomation": "",
+      "aiAgents": ""
+    }
+  },
+  "experience": {
+    "present": "",
+    "roles": {
+      "freelance": {
+        "title": "",
+        "bullets": ["", "", "", ""]
+      },
+      "tcit": {
+        "title": "",
+        "bullets": ["", "", "", ""]
+      },
+      "essilor": {
+        "title": "",
+        "bullets": ["", "", "", ""]
+      }
+    }
+  },
+  "education": {
+    "items": {
+      "university": {
+        "degree": "",
+        "detail": ""
+      },
+      "highschool": {
+        "degree": ""
+      }
+    }
+  },
+  "languages": {
+    "items": {
+      "spanish": {
+        "name": "",
+        "level": ""
+      },
+      "english": {
+        "name": "",
+        "level": ""
+      },
+      "german": {
+        "name": "",
+        "level": ""
+      }
+    }
+  },
+  "contact": {
+    "title": "",
+    "linkedin": "",
+    "github": ""
+  },
+  "cv": {
+    "address": "",
+    "nationality": ""
+  }
+}
