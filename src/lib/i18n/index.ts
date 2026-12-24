@@ -9,21 +9,20 @@ import es from './locales/es.json';
 // TYPES
 // ---------------------------
 
-export type Language = keyof typeof resources;
+export type Language = (typeof languages)[number];
 
 // ---------------------------
 // VALUES
 // ---------------------------
 
 export const defaultNS = 'translation';
+export const languages = ['en', 'de', 'es'] as const;
 
 export const resources = {
   en: { [defaultNS]: en },
   de: { [defaultNS]: de },
   es: { [defaultNS]: es },
-} as const;
-
-export const languages = Object.keys(resources) as Language[];
+} satisfies Record<Language, { translation: typeof en }>;
 
 // ---------------------------
 // SETTINGS
