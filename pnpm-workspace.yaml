@@ -1,0 +1,3 @@
+update:
+  ignoreDeps:
+    - typescript # "typescript:7" breaks "typescript-eslint"
