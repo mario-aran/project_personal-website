@@ -4,13 +4,13 @@ Prepare
 
 - `pnpm clean`: Delete installed files
 - `pnpm install`: Install dependencies
-- `pnpm up --latest -r --interactive`: Update dependencies
+- `pnpm up --latest --interactive`: Update dependencies
 - `pnpm approve-builds`: Approve post-install scripts
 
 Format & Check
 
-- `pnpm fmt`: Run formatter
-- `pnpm lint:fix`: Run linter
+- `pnpm format`: Run formatter
+- `pnpm lint`: Run linter
 - `pnpm typecheck`: Run type checker
 - `pnpm build`: Build app
 
@@ -23,15 +23,20 @@ Start
 
 ## Dependencies
 
+- "@react-pdf/renderer"
 - "react" | "react-dom" | "@types/react" | "@types/react-dom"
-- "shadcn" | "cn" | "class-variance-authority" | "tw-animate-css"
-  - "@base-ui/react"
-  - "@fontsource-variable/geist"
-  - "lucide-react"
+- "react-i18next" | "i18next" | "i18next-browser-languagedetector"
+- "shadcn" | "cn" | "class-variance-authority" | "tw-animate-css" | "@base-ui/react" | "@fontsource-variable/geist" | "lucide-react"
+  - "next-themes"
 - "tailwindcss" | "@tailwindcss/vite"
 - "babel-plugin-react-compiler" | "@babel/core" | "@rolldown/plugin-babel" | "@types/babel\_\_core"
-- "oxfmt"
-- "oxlint" | "tsrs"
+- "eslint" | "@eslint/js" | "globals" | "typescript-eslint" | "typescript"
+  - "eslint-config-prettier"
+  - "eslint-plugin-check-file"
+  - "eslint-plugin-react-hooks"
+  - "eslint-plugin-react-refresh"
+- "prettier"
+  - "prettier-plugin-tailwindcss"
 - "typescript" | "@types/node"
 - "vite" | "@vitejs/plugin-react"
 
