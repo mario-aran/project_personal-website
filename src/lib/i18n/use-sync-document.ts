@@ -1,3 +1,4 @@
+import { defaultLanguage } from '@/lib/i18n';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -6,7 +7,7 @@ export const useSyncDocument = () => {
   const { t, i18n } = useTranslation();
 
   useEffect(() => {
-    document.documentElement.lang = i18n.resolvedLanguage ?? 'en';
+    document.documentElement.lang = i18n.resolvedLanguage ?? defaultLanguage;
     document.title = t('meta.title');
     document
       .querySelector('meta[name="description"]')

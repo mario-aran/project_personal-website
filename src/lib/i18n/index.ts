@@ -17,6 +17,7 @@ export type Language = (typeof languages)[number];
 
 export const defaultNS = 'translation';
 export const languages = ['en', 'de', 'es'] as const;
+export const defaultLanguage: Language = 'en';
 
 export const resources = {
   en: { [defaultNS]: en },
@@ -33,7 +34,7 @@ void i18n
   .use(initReactI18next)
   .init({
     resources,
-    fallbackLng: 'en',
+    fallbackLng: defaultLanguage,
     supportedLngs: languages,
     nonExplicitSupportedLngs: true,
     interpolation: {
