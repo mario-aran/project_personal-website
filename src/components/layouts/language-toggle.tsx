@@ -1,10 +1,10 @@
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
-import { languages } from '@/lib/i18n';
+import { defaultLanguage, languages } from '@/lib/i18n';
 import { useTranslation } from 'react-i18next';
 
 export const LanguageToggle = () => {
   const { t, i18n } = useTranslation();
-  const current = i18n.resolvedLanguage ?? languages[0];
+  const current = i18n.resolvedLanguage ?? defaultLanguage;
 
   return (
     <ToggleGroup
