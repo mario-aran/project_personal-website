@@ -1,114 +1,122 @@
 {
   "meta": {
-    "title": "",
-    "description": ""
-  },
-  "actions": {
-    "downloadCv": ""
+    "title": "Mario Arancibia - Software Engineer | Data Engineer",
+    "description": "Software and Data Engineer with 11+ years of experience, specializing in TypeScript and SQL."
   },
   "nav": {
-    "profile": "",
-    "skills": "",
-    "experience": "",
-    "education": "",
-    "certifications": "",
-    "languages": "",
-    "contact": "",
-    "toggleTheme": "",
-    "changeLanguage": "",
-    "openMenu": "",
-    "closeMenu": "",
-    "skipToContent": ""
+    "profile": "Profile",
+    "skills": "Skills",
+    "experience": "Experience",
+    "education": "Education",
+    "certifications": "Certifications",
+    "languages": "Languages",
+    "contact": "Contact",
+    "toggleTheme": "Toggle theme",
+    "changeLanguage": "Change language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content"
   },
   "hero": {
-    "role": "",
-    "location": "",
-    "nationality": "",
-    "summary": ""
+    "role": "Software Engineer | Data Engineer",
+    "location": "Hamburg, Germany",
+    "summary": "Software and Data Engineer with 11+ years of experience, specializing in TypeScript and SQL. Skilled in full-stack applications, ERPs, system integrations, data pipelines and reporting. Confident leading technical teams and projects in international environments."
   },
   "sections": {
-    "profile": "",
-    "skills": "",
-    "experience": "",
-    "education": "",
-    "certifications": "",
-    "languages": "",
-    "contact": ""
+    "profile": "Profile",
+    "skills": "Skills",
+    "experience": "Experience",
+    "education": "Education",
+    "certifications": "Certifications",
+    "languages": "Languages",
+    "contact": "Contact"
   },
   "skills": {
     "items": {
-      "typescript": "",
-      "javascript": "",
-      "python": "",
-      "react": "",
-      "reactNative": "",
-      "nodejs": "",
-      "sql": "",
-      "nosql": "",
-      "etl": "",
-      "excel": "",
-      "sap": "",
-      "aws": "",
-      "docker": "",
-      "kubernetes": "",
-      "cicd": "",
-      "git": "",
-      "linux": "",
-      "testAutomation": "",
-      "aiAgents": ""
+      "typescript": "TypeScript",
+      "javascript": "JavaScript",
+      "python": "Python",
+      "react": "React",
+      "reactNative": "React Native",
+      "nodejs": "Node.js",
+      "apis": "APIs",
+      "microservices": "Microservices",
+      "sql": "SQL",
+      "nosql": "NoSQL",
+      "etl": "ETL",
+      "aws": "AWS",
+      "docker": "Docker",
+      "cicd": "CI/CD",
+      "testAutomation": "Test Automation",
+      "agenticCoding": "Agentic Coding",
+      "sap": "SAP",
+      "excel": "Excel"
     }
   },
   "experience": {
-    "present": "",
+    "present": "Present",
     "roles": {
       "freelance": {
-        "title": "",
-        "bullets": ["", "", "", ""]
+        "title": "Software Engineer | IT Consultant",
+        "bullets": [
+          "Developed an app for EssilorLuxottica to integrate AR/AP/GL from SAP B1 into SAP ECC, processing 12,000+ transactions daily (React, Express, PostgreSQL, Redis).",
+          "Developed SAP HANA queries for EssilorLuxottica to extract and transform BS/P&L/FA/AR/AP balances for the ERP migration.",
+          "Developed a banking benefits aggregator using web scraping to consolidate offers across 3 sources (Next.js, MongoDB).",
+          "Mentored 14 students 1:1 in TypeScript and SQL via Superprof, covering full-stack development, database design and interview prep."
+        ]
       },
       "tcit": {
-        "title": "",
-        "bullets": ["", "", "", ""]
+        "title": "Technical Lead",
+        "bullets": [
+          "Led a team of 12 developers, enforcing code reviews and CI/CD pipelines.",
+          "Architected microservices for Salfa, handling car bookings, payments, contracts and SAP integrations (NestJS, RabbitMQ, Kubernetes, AWS).",
+          "Developed an online auction platform for Tattersall, processing 170+ auctions per year (React, NestJS, PostgreSQL, Redis, AWS).",
+          "Developed a KPI dashboard to track developer allocation across projects, reducing idle time by 23% (Google Sheets, Apps Script, Trello API)."
+        ]
       },
       "essilor": {
-        "title": "",
-        "bullets": ["", "", "", ""]
+        "title": "IT Analyst → IT Manager → Technical Project Manager (LATAM)",
+        "bullets": [
+          "Led the MEyes sales report integration across 4 countries, building ETL pipelines to centralize data for the global HQ in France.",
+          "Developed a middleware API to integrate the web order system with regional ERPs, processing 3,000+ orders daily (Express, PostgreSQL).",
+          "Led the ERP migration to SAP B1, reducing licensing costs by 39%.",
+          "Developed an order management app with E2E tracking to integrate XML orders into SAP B1, automating 80% of order fulfillment (PHP, MySQL)."
+        ]
       }
     }
   },
   "education": {
     "items": {
       "university": {
-        "degree": "",
-        "detail": ""
+        "degree": "Ingeniero Civil en Computación e Informática",
+        "detail": "Computer Engineering and Informatics (M.Sc. equivalent, ZAB)"
       },
       "highschool": {
-        "degree": ""
+        "degree": "High School Diploma"
       }
     }
   },
   "languages": {
     "items": {
       "spanish": {
-        "name": "",
-        "level": ""
+        "name": "Spanish",
+        "level": "Native"
       },
       "english": {
-        "name": "",
-        "level": ""
+        "name": "English",
+        "level": "C1, Linguaskill - Cambridge English"
       },
       "german": {
-        "name": "",
-        "level": ""
+        "name": "German",
+        "level": "C1, Deutsches Sprachdiplom II - KMK"
       }
     }
   },
   "contact": {
-    "title": "",
-    "linkedin": "",
-    "github": ""
-  },
-  "cv": {
-    "address": "",
-    "nationality": ""
+    "title": "Let's connect",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "xing": "Xing",
+    "superprof": "Superprof"
   }
 }

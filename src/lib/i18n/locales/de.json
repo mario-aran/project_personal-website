@@ -1,114 +1,122 @@
 {
   "meta": {
-    "title": "",
-    "description": ""
-  },
-  "actions": {
-    "downloadCv": ""
+    "title": "Mario Arancibia - Softwareentwickler | Data Engineer",
+    "description": "Software- und Datenentwickler mit über 11 Jahren Erfahrung, spezialisiert auf TypeScript und SQL."
   },
   "nav": {
-    "profile": "",
-    "skills": "",
-    "experience": "",
-    "education": "",
-    "certifications": "",
-    "languages": "",
-    "contact": "",
-    "toggleTheme": "",
-    "changeLanguage": "",
-    "openMenu": "",
-    "closeMenu": "",
-    "skipToContent": ""
+    "profile": "Profil",
+    "skills": "Fähigkeiten",
+    "experience": "Berufserfahrung",
+    "education": "Ausbildung",
+    "certifications": "Zertifizierungen",
+    "languages": "Sprachen",
+    "contact": "Kontakt",
+    "toggleTheme": "Design wechseln",
+    "changeLanguage": "Sprache ändern",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "skipToContent": "Zum Inhalt springen"
   },
   "hero": {
-    "role": "",
-    "location": "",
-    "nationality": "",
-    "summary": ""
+    "role": "Softwareentwickler | Data Engineer",
+    "location": "Hamburg, Deutschland",
+    "summary": "Software- und Datenentwickler mit über 11 Jahren Erfahrung, spezialisiert auf TypeScript und SQL. Versiert in Full-Stack-Anwendungen, ERP-Systemen, Systemintegrationen, Datenpipelines und Reporting. Erfahren in der Leitung technischer Teams und Projekte in internationalen Umgebungen."
   },
   "sections": {
-    "profile": "",
-    "skills": "",
-    "experience": "",
-    "education": "",
-    "certifications": "",
-    "languages": "",
-    "contact": ""
+    "profile": "Profil",
+    "skills": "Fähigkeiten",
+    "experience": "Berufserfahrung",
+    "education": "Ausbildung",
+    "certifications": "Zertifizierungen",
+    "languages": "Sprachen",
+    "contact": "Kontakt"
   },
   "skills": {
     "items": {
-      "typescript": "",
-      "javascript": "",
-      "python": "",
-      "react": "",
-      "reactNative": "",
-      "nodejs": "",
-      "sql": "",
-      "nosql": "",
-      "etl": "",
-      "excel": "",
-      "sap": "",
-      "aws": "",
-      "docker": "",
-      "kubernetes": "",
-      "cicd": "",
-      "git": "",
-      "linux": "",
-      "testAutomation": "",
-      "aiAgents": ""
+      "typescript": "TypeScript",
+      "javascript": "JavaScript",
+      "python": "Python",
+      "react": "React",
+      "reactNative": "React Native",
+      "nodejs": "Node.js",
+      "apis": "APIs",
+      "microservices": "Microservices",
+      "sql": "SQL",
+      "nosql": "NoSQL",
+      "etl": "ETL",
+      "aws": "AWS",
+      "docker": "Docker",
+      "cicd": "CI/CD",
+      "testAutomation": "Testautomatisierung",
+      "agenticCoding": "Agentisches Coding",
+      "sap": "SAP",
+      "excel": "Excel"
     }
   },
   "experience": {
-    "present": "",
+    "present": "Heute",
     "roles": {
       "freelance": {
-        "title": "",
-        "bullets": ["", "", "", ""]
+        "title": "Softwareentwickler | IT-Berater",
+        "bullets": [
+          "Entwickelte eine App für EssilorLuxottica zur Integration von AR/AP/GL aus SAP B1 in SAP ECC mit über 12.000 Transaktionen täglich (React, Express, PostgreSQL, Redis).",
+          "Entwickelte SAP-HANA-Abfragen für EssilorLuxottica zur Extraktion und Transformation von BS/P&L/FA/AR/AP-Salden für die ERP-Migration.",
+          "Entwickelte einen Aggregator für Bankvorteile mittels Web Scraping, um Angebote aus 3 Quellen zu bündeln (Next.js, MongoDB).",
+          "Betreute 14 Studierende 1:1 in TypeScript und SQL über Superprof, mit den Themen Full-Stack-Entwicklung, Datenbankdesign und Interviewvorbereitung."
+        ]
       },
       "tcit": {
-        "title": "",
-        "bullets": ["", "", "", ""]
+        "title": "Technical Lead",
+        "bullets": [
+          "Leitete ein Team von 12 Entwicklern und setzte Code-Reviews sowie CI/CD-Pipelines durch.",
+          "Architektierte Microservices für Salfa für Autobuchungen, Zahlungen, Verträge und SAP-Integrationen (NestJS, RabbitMQ, Kubernetes, AWS).",
+          "Entwickelte eine Online-Auktionsplattform für Tattersall mit über 170 Auktionen pro Jahr (React, NestJS, PostgreSQL, Redis, AWS).",
+          "Entwickelte ein KPI-Dashboard zur Verfolgung der Entwicklerzuordnung über Projekte hinweg, wodurch Leerlaufzeiten um 23 % reduziert wurden (Google Sheets, Apps Script, Trello API)."
+        ]
       },
       "essilor": {
-        "title": "",
-        "bullets": ["", "", "", ""]
+        "title": "IT-Analyst → IT-Manager → Technischer Projektmanager (LATAM)",
+        "bullets": [
+          "Leitete die Integration des MEyes-Verkaufsberichts in 4 Ländern und baute ETL-Pipelines auf, um Daten für die globale Zentrale in Frankreich zu zentralisieren.",
+          "Entwickelte eine Middleware-API zur Integration des Web-Bestellsystems mit regionalen ERPs, die täglich über 3.000 Bestellungen verarbeitet (Express, PostgreSQL).",
+          "Leitete die ERP-Migration zu SAP B1 und senkte die Lizenzkosten um 39 %.",
+          "Entwickelte eine Bestellverwaltungs-App mit End-to-End-Tracking zur Integration von XML-Bestellungen in SAP B1 und automatisierte 80 % der Auftragsabwicklung (PHP, MySQL)."
+        ]
       }
     }
   },
   "education": {
     "items": {
       "university": {
-        "degree": "",
-        "detail": ""
+        "degree": "Ingeniero Civil en Computación e Informática",
+        "detail": "Informatik und Computertechnik (entspricht M.Sc., ZAB)"
       },
       "highschool": {
-        "degree": ""
+        "degree": "Sekundarschulabschluss"
       }
     }
   },
   "languages": {
     "items": {
       "spanish": {
-        "name": "",
-        "level": ""
+        "name": "Spanisch",
+        "level": "Muttersprache"
       },
       "english": {
-        "name": "",
-        "level": ""
+        "name": "Englisch",
+        "level": "C1, Linguaskill - Cambridge English"
       },
       "german": {
-        "name": "",
-        "level": ""
+        "name": "Deutsch",
+        "level": "C1, Deutsches Sprachdiplom II - KMK"
       }
     }
   },
   "contact": {
-    "title": "",
-    "linkedin": "",
-    "github": ""
-  },
-  "cv": {
-    "address": "",
-    "nationality": ""
+    "title": "Lass uns vernetzen",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "xing": "Xing",
+    "superprof": "Superprof"
   }
 }
