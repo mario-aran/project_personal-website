@@ -1,8 +1,8 @@
 import { AppProvider } from './provider';
-import { AppRouter } from './router';
+import { LandingRoute } from './routes/landing';
 
 export const App = () => (
   <AppProvider>
-    <AppRouter />
+    <LandingRoute />
   </AppProvider>
 );
