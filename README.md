@@ -23,7 +23,6 @@ Start
 
 ## Dependencies
 
-- "@react-pdf/renderer"
 - "react" | "react-dom" | "@types/react" | "@types/react-dom"
 - "react-i18next" | "i18next" | "i18next-browser-languagedetector"
 - "shadcn" | "cn" | "class-variance-authority" | "tw-animate-css" | "@base-ui/react" | "@fontsource-variable/geist" | "lucide-react"
