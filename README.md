@@ -25,6 +25,7 @@ Start
 
 - "react" | "react-dom" | "@types/react" | "@types/react-dom"
 - "react-i18next" | "i18next" | "i18next-browser-languagedetector"
+- "react-icons"
 - "shadcn" | "cn" | "class-variance-authority" | "tw-animate-css" | "@base-ui/react" | "@fontsource-variable/geist" | "lucide-react"
   - "next-themes"
 - "tailwindcss" | "@tailwindcss/vite"
