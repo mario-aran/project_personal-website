@@ -1,5 +1,8 @@
+import { AppProvider } from './provider';
+import { LandingRoute } from './routes/landing';
+
 export const App = () => (
-  <main>
-    <h1>Hello World</h1>
-  </main>
+  <AppProvider>
+    <LandingRoute />
+  </AppProvider>
 );

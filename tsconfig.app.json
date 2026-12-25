@@ -1,5 +1,3 @@
-// note: In vite, this tsconfig is for application code
-
 {
   "compilerOptions": {
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
@@ -23,6 +21,9 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
+
+    // Custom
+    "resolveJsonModule": true,
 
     // Path aliases
     "paths": { "@/*": ["./src/*"] }

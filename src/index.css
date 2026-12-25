@@ -1,7 +1,7 @@
-/* "tailwind" */
+/* Tailwindcss */
 @import 'tailwindcss';
 
-/* "shadcn": Created by shadcn cli */
+/* Added by shadcn cli */
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 @import '@fontsource-variable/geist';

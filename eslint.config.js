@@ -1,5 +1,3 @@
-// docs: https://typescript-eslint.io/users/configs
-
 import js from '@eslint/js';
 import eslintConfigPrettier from 'eslint-config-prettier';
 import checkFile from 'eslint-plugin-check-file';
@@ -10,11 +8,7 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig(
-  // Ignored files
-  globalIgnores([
-    '**/dist/',
-    '**/components/shadcn', // "shadcn" components
-  ]),
+  globalIgnores(['**/dist/', '**/components/ui/']),
 
   // Extended configs
   js.configs.recommended,
@@ -23,11 +17,10 @@ export default defineConfig(
   reactHooks.configs.flat.recommended,
   reactRefresh.configs.vite,
 
-  // Linting with "Type Information" + globals
   {
     languageOptions: {
       globals: globals.browser,
-      parserOptions: { projectService: true },
+      parserOptions: { projectService: true }, // Linting with "Type Information"
     },
   },
   { files: ['**/*.js'], extends: [tseslint.configs.disableTypeChecked] },
@@ -43,7 +36,6 @@ export default defineConfig(
           patterns: [
             { group: ['..', 'src'], message: 'Use path alias' },
             { group: ['index'], message: 'Avoid barrel imports' },
-            { group: ['*.js', '*.ts'], message: 'Avoid extensions' },
           ],
         },
       ],
