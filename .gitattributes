@@ -1,2 +1,5 @@
 # Enforce LF line endings in repo
 * text eol=lf
+
+# Keep binary images untouched
+*.png binary
