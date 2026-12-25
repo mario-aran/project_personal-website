@@ -7,7 +7,7 @@ import { Header } from '@/features/cv/components/header';
 import { HeroSection } from '@/features/cv/components/hero-section';
 import { LanguagesSection } from '@/features/cv/components/languages-section';
 import { SkillsSection } from '@/features/cv/components/skills-section';
-import { profile } from '@/features/cv/data/cv';
+import { profile } from '@/features/cv/data';
 import { useTranslation } from 'react-i18next';
 
 const year = new Date().getFullYear();
