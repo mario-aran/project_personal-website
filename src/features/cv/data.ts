@@ -5,7 +5,7 @@ export const profile = {
     github: 'https://github.com/mario-aran',
     xing: 'https://www.xing.com/profile/Mario_Arancibia05997',
     superprof:
-      'https://www.superprof.com.bo/conviertete-programador-analista-datos-junto-tech-lead-con-anos-experiencia.html',
+      'https://www.superprof.cl/conviertete-programador-analista-datos-junto-tech-lead-con-anos-experiencia.html',
   },
 } as const;
 
